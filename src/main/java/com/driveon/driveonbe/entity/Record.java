@@ -1,13 +1,17 @@
 package com.driveon.driveonbe.entity;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-import java.time.Instant;
+import java.time.LocalDateTime;
 
 @Getter
 @Setter
+@NoArgsConstructor
+@AllArgsConstructor
 @Entity
 @Table(name = "records", schema = "driveon")
 public class Record {
@@ -23,6 +27,6 @@ public class Record {
     private Integer distance;
 
     @Column(name = "played_at")
-    private Instant playedAt;
+    private LocalDateTime playedAt;
 
 }
