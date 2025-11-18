@@ -47,7 +47,7 @@ DriveOn Backend는 DriveOn 게임에서 플레이어의 기록을 저장하고 �
 
 
 **Response** : distance 기록이 높은 순으로 정렬된 기록 목록을 반환한다
-```json
+```json5
 [
   {
     "playerName": "bobo",
@@ -59,6 +59,6 @@ DriveOn Backend는 DriveOn 게임에서 플레이어의 기록을 저장하고 �
     "distance": 980,
     "playedAt": "2025-11-18T11:30:00Z"
   },
-  ... // (최대 10개)
+  //... (최대 10개)
 ]
 ```
