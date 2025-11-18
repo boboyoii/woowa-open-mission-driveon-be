@@ -1,4 +1,4 @@
-package com.driveon.driveonbe.domain;
+package com.driveon.driveonbe.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
