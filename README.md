@@ -7,7 +7,7 @@ DriveOn Backend는 DriveOn 게임에서 플레이어의 기록을 저장하고 �
 
 - 프레임워크 : Spring Boot 3.5
 - 언어 : Java 17
-- 데이터베이스 : MySQL
+- 데이터베이스 : PostgreSQL (Supabase)
 - ORM : Spring Data JPA
 - 빌드 도구 : Gradle
 
